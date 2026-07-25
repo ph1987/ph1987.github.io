@@ -1,659 +1,168 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="pt-BR">
 <head>
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<title>Philipe Tavares</title>
-	<meta name="description" content="Philipe Tavares - Portfolio">
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<link rel="shortcut icon" type="image/x-icon" href="favicon_goomba.ico">
-
-	<!-- STYLESHEETS -->
-	<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" media="all">
-	<link rel="stylesheet" href="css/all.min.css" type="text/css" media="all">
-	<link rel="stylesheet" href="css/simple-line-icons.css" type="text/css" media="all">
-	<link rel="stylesheet" href="css/slick.css" type="text/css" media="all">
-	<link rel="stylesheet" href="css/animate.css" type="text/css" media="all">
-	<link rel="stylesheet" href="css/magnific-popup.css" type="text/css" media="all">
-	<link rel="stylesheet" href="css/style.css" type="text/css" media="all">
-
-	<!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Retro Page</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="favicon_goomba.ico" type="image/x-icon">
 </head>
+<body>
+<div class="wrap">
 
-<body class="dark">
+  <div class="firebar"></div>
 
-<!-- Preloader -->
-<div id="preloader">
-	<div class="outer">
-		<!-- Google Chrome -->
-		<div class="infinityChrome">
-			<div></div>
-			<div></div>
-			<div></div>
-		</div>
+  <div class="banner">
+    <div class="welcome">★ WELCOME TO ★</div>
+    <h1>MY RETRO PAGE</h1>
+    <div class="tagline">This is not a portfolio. It's a time machine.</div>
+  </div>
 
-		<!-- Safari and others -->
-		<div class="infinity">
-			<div>
-				<span></span>
-			</div>
-			<div>
-				<span></span>
-			</div>
-			<div>
-				<span></span>
-			</div>
-		</div>
-		<!-- Stuff -->
-		<svg xmlns="http://www.w3.org/2000/svg" version="1.1" class="goo-outer">
-			<defs>
-				<filter id="goo">
-					<feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur" />
-					<feColorMatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo" />
-					<feBlend in="SourceGraphic" in2="goo" />
-				</filter>
-			</defs>
-		</svg>
-	</div>
+  <div class="marquee-bar">
+    <marquee behavior="scroll" direction="left">&lt;&lt;·--==(( o ))==--·&gt;&gt; Best viewed in Netscape Navigator 3.0 at 800x600 &nbsp; ♥ Sign my guestbook!!! ♥ &nbsp; <img src="uploads/moonwalk-mj.gif" alt="Moonwalk"> &nbsp; This page is 100% vibe-coded HTML &nbsp; <img src="uploads/fire.gif" alt="fire"> &nbsp; Don't forget to bookmark me!!! &nbsp; UNDER CONSTRUCTION &nbsp; &lt;&lt;·--==(( o ))==--·&gt;&gt;</marquee>
+  </div>
+
+  <div class="main-row">
+    <div class="sidebar">
+      <h2>★ MENU ★</h2>
+      <a class="menu-item active" onclick="showSection('about')">ABOUT</a>
+      <a class="menu-item" onclick="showSection('work')">WORK</a>
+      <div class="visitors-box">
+        <div class="label">VISITORS</div>
+        <div class="digits" id="visitor-digits"></div>
+      </div>
+
+      <div class="mail-box">
+        <img class="walter-photo" src="uploads/walter_1.jpg" alt="Walter White">
+        <div class="walter-caption">Save Walter White</div>
+        <a class="donate-btn" href="#">Click Here<br>to Donate</a>
+      </div>
+
+      <a class="allyourbase-box" href="https://www.youtube.com/watch?v=qItugh-fFgg" target="_blank" rel="noopener noreferrer">
+        <img src="uploads/allyourbase.gif" alt="All your base are belong to us">
+      </a>
+
+      <!--
+      <a class="warning-box" href="https://www.youtube.com/watch?v=b2pD0B9Rfps" target="_blank" rel="noopener noreferrer">
+        <div class="title">! ! W A R N I N G ! !</div>
+        <div class="body">NO MATTER WHAT HAPPENS,<br><b>DON'T CLICK HERE</b></div>
+        <div class="note">(seriously... don't)</div>
+      </a>
+      -->
+    </div>
+
+    <div class="right-col">
+    <div class="content">
+      <h2 id="section-title">☆ About Me ☆</h2>
+      <div class="inner">
+
+        <div id="about-section">
+          <div class="about-flex">
+            <div class="about-photo">
+              <img src="uploads/me-pixel-gpt.png" alt="Philipe Tavares">
+            </div>
+            <div class="about-text">
+              <h3>Philipe Tavares</h3>
+              <div class="role">Senior Software Engineer @ Skyone</div>
+              <div class="author">Node.js · TypeScript · NestJS · React</div>
+              <p>With experience in software development since 2009, I'm a Senior Software Engineer passionate about building solid back-end systems and clean front-end experiences. At Skyone, I work with Node.js, TypeScript, NestJS and React, and I hold a postgraduate degree in Full Stack Development from XP Educação and a Bachelor's in Computer Science from Universidade Veiga de Almeida. Along the way I've built software for companies like INEA and IBGE, always focused on writing reliable, well-engineered code.</p>
+              <div class="location">📍 <b>Location:</b> Brasilia, Federal District, Brazil</div>
+              <div class="social-buttons">
+                <a class="social-btn resume" href="uploads/philipeTavares.pdf" target="_blank" rel="noopener noreferrer" download>
+                  <svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg"><path d="M369.9 97.9L286 14C277 5 264.8-.1 252.1-.1H48C21.5 0 0 21.5 0 48v416c0 26.5 21.5 48 48 48h288c26.5 0 48-21.5 48-48V131.9c0-12.7-5-24.9-14.1-34zM332.1 128H256V51.9l76.1 76.1zM48 464V48h160v104c0 13.3 10.7 24 24 24h104v288H48zm250.2-143.7c-12.2-12-47-8.7-64.4-6.5-17.2-10.5-28.7-25-36.8-46.3 3.9-16.1 10.1-40.6 5.4-56-4.2-26.2-37.8-23.6-42.6-5.9-4.4 16.1-.4 38.5 7 67.1-10 23.9-24.9 56-35.4 74.4-20 10.3-47 26.2-51 46.2-3.3 15.8 26 55.2 76.1-31.2 22.4-7.4 46.8-16.5 68.4-20.1 18.9 10.2 41 17 55.8 17 25.5 0 28-28.2 17.5-38.7zm-198.1 77.8c5.1-13.7 24.5-29.5 30.4-35-19 30.3-30.4 35.7-30.4 35zm81.6-190.6c7.4 0 6.7 32.1 1.8 40.8-4.4-13.9-4.3-40.8-1.8-40.8zm-24.4 136.6c9.7-16.9 18-37 24.7-54.7 8.3 15.1 18.9 27.2 30.1 35.5-20.8 4.3-38.9 13.1-54.8 19.2zm131.6-5s-5 6-37.3-7.8c35.1-2.6 40.9 5.4 37.3 7.8z"/></svg>
+                  Resume/CV
+                </a>
+                <a class="social-btn linkedin" href="https://www.linkedin.com/in/philipetavares/" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zm-46.44-341C24.09 107 0 82.9 0 53.4a53.4 53.4 0 0 1 106.8 0c0 29.5-24.1 53.6-53.4 53.6zM447.9 448h-92.68V302.4c0-34.7-.7-79.3-48.29-79.3-48.29 0-55.7 37.7-55.7 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+                  LinkedIn
+                </a>
+                <a class="social-btn github" href="https://github.com/ph1987" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 496 512" xmlns="http://www.w3.org/2000/svg"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="work-section" style="display:none;">
+          <div class="job">
+            <p class="role">Senior Fullstack Developer</p>
+            <p class="company"><a href="https://www.skyone.solutions/" target="_blank" rel="noopener noreferrer">Skyone</a> ♦ Mar 2021 - Present</p>
+            <p class="desc">Creation and maintenance of the company's customer portal Web Application, where the 5000+ customers can open tickets, manage servers, payments and resources. Working on all fronts of the project: Backend (NestJS, TypeScript, Docker, SQL Server), Frontend (React), Code-Review, Deploy (Jenkins, Kubernetes).</p>
+          </div>
+          <div class="job">
+            <p class="role">Web Developer</p>
+            <p class="company"><a href="https://www.brilliantmachine.com.br/" target="_blank" rel="noopener noreferrer">Brilliant Machine</a> ♦ Jun 2019 - Mar 2021</p>
+            <p class="desc">On-site in Rio de Janeiro, developing web applications with C#, Angular and PHP.</p>
+          </div>
+          <div class="job">
+            <p class="role">Web Developer</p>
+            <p class="company"><a href="https://www.inea.rj.gov.br/" target="_blank" rel="noopener noreferrer">INEA</a> ♦ Jun 2019 - Mar 2021</p>
+            <p class="desc">Developed web applications for the Rio de Janeiro state government using C#, Angular and PHP.</p>
+          </div>
+          <div class="job">
+            <p class="role">Web Developer</p>
+            <p class="company"><a href="https://www.ibge.gov.br/" target="_blank" rel="noopener noreferrer">IBGE</a> ♦ Sep 2017 - May 2019</p>
+            <p class="desc">Software development for government statistics analysis of Brazil. Built software that enables the collection, treatment and generation of official indices for the Government, using C#, .NET Core, MariaDB and Redis.</p>
+          </div>
+          <div class="job">
+            <p class="role">Web Developer</p>
+            <p class="company"><a href="https://www.firjan.com.br/" target="_blank" rel="noopener noreferrer">FIRJAN</a> ♦ Feb 2016 - May 2016</p>
+            <p class="desc">Temporary contract for maintenance and improvement of two websites, using PHP, MySQL, HTML, CSS and JavaScript.</p>
+          </div>
+          <div class="job">
+            <p class="role">Web Developer</p>
+            <p class="company"><a href="https://piloti.com.br/" target="_blank" rel="noopener noreferrer">Piloti Mobile & Internet</a> ♦ Feb 2011 - Jun 2015</p>
+            <p class="desc">Development of web applications at this digital agency, using mainly C#, JavaScript, ASP.NET MVC and SQL Server/MySQL.</p>
+          </div>
+          <div class="job">
+            <p class="role">Web Developer</p>
+            <p class="company"><a href="https://www.360dbi.com.br/" target="_blank" rel="noopener noreferrer">360DBI / ZonaInternet</a> ♦ Oct 2009 - Jan 2011</p>
+            <p class="desc">Development of web applications, using mainly .NET VB, PHP and MySQL.</p>
+          </div>
+          <div class="job">
+            <p class="role">IT Support</p>
+            <p class="company"><a href="https://www.alerj.rj.gov.br/" target="_blank" rel="noopener noreferrer">ALERJ - Assembleia Legislativa do Rio de Janeiro</a> ♦ Oct 2004 - Dec 2006</p>
+            <p class="desc">Hardware and software technical support.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="gifs-section">
+      <img src="uploads/aol.gif" alt="America Online - Dialing...">
+      <img src="uploads/mac_plus.gif" alt="Mac Plus">
+    </div>
+    </div>
+  </div>
+
+  <div class="countdown">
+    <div class="blink-title">*** COUNTDOWN TO Y2K38 ***</div>
+    <div class="time" id="countdown-time">6027 DAYS 14 : 45 : 35</div>
+    <div class="sub">until the Y2038 bug hits... are YOU ready?!</div>
+  </div>
+
+  <div class="construction-strip">
+    <div class="tape"></div>
+    <div class="msg">🚧 UNDER CONSTRUCTION 🚧</div>
+    <div class="tape"></div>
+  </div>
+
+  <div class="footer">
+    © 1997 Philipe Tavares · Made with Microsoft FrontPage · No frames. No problem.
+    <div class="badges">
+      <img src="uploads/netscape.gif" alt="Netscape">
+      <img src="uploads/explorer.gif" alt="Internet Explorer">
+      <img src="uploads/madewithmac.gif" alt="Made with Mac">
+      <img src="uploads/GeoCities.gif" alt="GeoCities">
+    </div>
+  </div>
+
 </div>
 
-<!-- mobile header -->
-<header class="mobile-header-1">
-	<div class="container">
-		<!-- menu icon -->
-		<div class="menu-icon d-inline-flex mr-4">
-			<button>
-				<span></span>
-			</button>
-		</div>
-		<!-- logo image -->
-		<!--
-		<div class="site-logo">
-			<a href="index-dark.html">
-				<img src="images/logo.svg" alt="Bolby" />
-			</a>
-		</div>
-		-->
-	</div>
-</header>
-
-<!-- desktop header -->
-<header class="desktop-header-1 d-flex align-items-start flex-column">
-	
-	<!-- logo image -->
-	<!--
-	<div class="site-logo">
-		<a href="index-dark.html">
-			<img src="images/logo.svg" alt="Bolby" />
-		</a>
-	</div>
-	-->
-	<!-- main menu -->
-	<nav>
-		<ul class="vertical-menu scrollspy">
-			<li class="active"><a href="#home"><i class="icon-home"></i>Home</a></li>
-			<li><a href="#experience"><i class="icon-graduation"></i>Experience</a></li>
-			<li><a href="#works"><i class="icon-layers"></i>Works</a></li>
-			<!-- <li><a href="#blog"><i class="icon-note"></i>Blog</a></li> -->
-			
-		</ul>
-	</nav>
-	
-	<!-- site footer -->
-	<div class="footer">
-		<!-- copyright text -->
-		<span class="copyright">© 2023 Philipe Tavares</span>
-	</div>
-
-</header>
-
-<!-- main layout -->
-<main class="content">
-	
-	<!-- section home -->
-	<section id="home" class="home d-flex align-items-center">
-		<div class="container">
-
-			<!-- intro -->
-			<div class="intro">
-				<!-- avatar image -->
-				<img src="lnkdn.jpeg" width="150" alt="Philipe" class="mb-4" />
-
-				<!-- info -->
-				<h1 class="mb-2 mt-0">Philipe Tavares</h1>
-				<span>Full-Stack developer</span>
-
-				<!-- social icons -->
-				<ul class="social-icons light list-inline mb-0 mt-4">
-					<li class="list-inline-item"><a target="_blank" href="https://github.com/ph1987"><i class="fab fa-github"></i></a></li>
-					<li class="list-inline-item"><a target="_blank" href="https://www.linkedin.com/in/philipetavares/"><i class="fab fa-linkedin"></i></a></li>
-				</ul>
-				
-				<br/>
-				
-				<i class="fas fa-envelope" style="font-size:18px;"></i>  <span style="font-size:20px;"> &nbsp;ph1987@gmail.com</span>
-
-			</div>
-			
-			<!-- scroll down mouse wheel -->
-			<div class="scroll-down">
-				<a href="#about" class="mouse-wrapper">
-					<span>Scroll Down</span>
-					<span class="mouse">
-						<span class="wheel"></span>
-					</span>
-				</a>
-			</div>
-
-			<!-- parallax layers -->
-			<div class="parallax" data-relative-input="true">
-
-				<svg width="27" height="29" data-depth="0.3" class="layer p1" xmlns="http://www.w3.org/2000/svg"><path d="M21.15625.60099c4.37954 3.67487 6.46544 9.40612 5.47254 15.03526-.9929 5.62915-4.91339 10.30141-10.2846 12.25672-5.37122 1.9553-11.3776.89631-15.75715-2.77856l2.05692-2.45134c3.50315 2.93948 8.3087 3.78663 12.60572 2.22284 4.297-1.5638 7.43381-5.30209 8.22768-9.80537.79387-4.50328-.8749-9.08872-4.37803-12.02821L21.15625.60099z" fill="#FFD15C" fill-rule="evenodd"/></svg>
-
-				<svg width="26" height="26" data-depth="0.2" class="layer p2" xmlns="http://www.w3.org/2000/svg"><path d="M13 3.3541L2.42705 24.5h21.1459L13 3.3541z" stroke="#FF4C60" stroke-width="3" fill="none" fill-rule="evenodd"/></svg>
-
-				<svg width="30" height="25" data-depth="0.3" class="layer p3" xmlns="http://www.w3.org/2000/svg"><path d="M.1436 8.9282C3.00213 3.97706 8.2841.92763 14.00013.92796c5.71605.00032 10.9981 3.04992 13.85641 8 2.8583 4.95007 2.8584 11.0491-.00014 16.00024l-2.77128-1.6c2.28651-3.96036 2.28631-8.84002.00011-12.8002-2.2862-3.96017-6.5124-6.40017-11.08513-6.4-4.57271.00018-8.79872 2.43984-11.08524 6.4002l-2.77128-1.6z" fill="#44D7B6" fill-rule="evenodd"/></svg>
-
-				<svg width="15" height="23" data-depth="0.6" class="layer p4" xmlns="http://www.w3.org/2000/svg"><rect transform="rotate(30 9.86603 10.13397)" x="7" width="3" height="25" rx="1.5" fill="#FFD15C" fill-rule="evenodd"/></svg>
-
-				<svg width="15" height="23" data-depth="0.2" class="layer p5" xmlns="http://www.w3.org/2000/svg"><rect transform="rotate(30 9.86603 10.13397)" x="7" width="3" height="25" rx="1.5" fill="#6C6CE5" fill-rule="evenodd"/></svg>
-
-				<svg width="49" height="17" data-depth="0.5" class="layer p6" xmlns="http://www.w3.org/2000/svg"><g fill="#FF4C60" fill-rule="evenodd"><path d="M.5 16.5c0-5.71709 2.3825-10.99895 6.25-13.8567 3.8675-2.85774 8.6325-2.85774 12.5 0C23.1175 5.50106 25.5 10.78292 25.5 16.5H23c0-4.57303-1.90625-8.79884-5-11.08535-3.09375-2.28652-6.90625-2.28652-10 0C4.90625 7.70116 3 11.92697 3 16.5H.5z"/><path d="M23.5 16.5c0-5.71709 2.3825-10.99895 6.25-13.8567 3.8675-2.85774 8.6325-2.85774 12.5 0C46.1175 5.50106 48.5 10.78292 48.5 16.5H46c0-4.57303-1.90625-8.79884-5-11.08535-3.09375-2.28652-6.90625-2.28652-10 0-3.09375 2.28651-5 6.51232-5 11.08535h-2.5z"/></g></svg>
-
-				<svg width="26" height="26" data-depth="0.4" class="layer p7" xmlns="http://www.w3.org/2000/svg"><path d="M13 22.6459L2.42705 1.5h21.1459L13 22.6459z" stroke="#FFD15C" stroke-width="3" fill="none" fill-rule="evenodd"/></svg>
-
-				<svg width="19" height="21" data-depth="0.3" class="layer p8" xmlns="http://www.w3.org/2000/svg"><rect transform="rotate(-40 6.25252 10.12626)" x="7" width="3" height="25" rx="1.5" fill="#6C6CE5" fill-rule="evenodd"/></svg>
-
-				<svg width="30" height="25" data-depth="0.3" data-depth-y="-1.30" class="layer p9" xmlns="http://www.w3.org/2000/svg"><path d="M29.8564 16.0718c-2.85854 4.95114-8.1405 8.00057-13.85654 8.00024-5.71605-.00032-10.9981-3.04992-13.85641-8-2.8583-4.95007-2.8584-11.0491.00014-16.00024l2.77128 1.6c-2.28651 3.96036-2.28631 8.84002-.00011 12.8002 2.2862 3.96017 6.5124 6.40017 11.08513 6.4 4.57271-.00018 8.79872-2.43984 11.08524-6.4002l2.77128 1.6z" fill="#6C6CE5" fill-rule="evenodd"/></svg>
-
-				<svg width="47" height="29" data-depth="0.2" class="layer p10" xmlns="http://www.w3.org/2000/svg"><g fill="#44D7B6" fill-rule="evenodd"><path d="M46.78878 17.19094c-1.95535 5.3723-6.00068 9.52077-10.61234 10.8834-4.61167 1.36265-9.0893-.26708-11.74616-4.27524-2.65686-4.00817-3.08917-9.78636-1.13381-15.15866l2.34923.85505c-1.56407 4.29724-1.2181 8.92018.90705 12.12693 2.12514 3.20674 5.70772 4.5107 9.39692 3.4202 3.68921-1.0905 6.92581-4.40949 8.48988-8.70673l2.34923.85505z"/><path d="M25.17585 9.32448c-1.95535 5.3723-6.00068 9.52077-10.61234 10.8834-4.61167 1.36264-9.0893-.26708-11.74616-4.27525C.16049 11.92447-.27182 6.14628 1.68354.77398l2.34923.85505c-1.56407 4.29724-1.2181 8.92018.90705 12.12692 2.12514 3.20675 5.70772 4.5107 9.39692 3.4202 3.68921-1.0905 6.92581-4.40948 8.48988-8.70672l2.34923.85505z"/></g></svg>
-
-				<svg width="33" height="20" data-depth="0.5" class="layer p11" xmlns="http://www.w3.org/2000/svg"><path d="M32.36774.34317c.99276 5.63023-1.09332 11.3614-5.47227 15.03536-4.37895 3.67396-10.3855 4.73307-15.75693 2.77837C5.76711 16.2022 1.84665 11.53014.8539 5.8999l3.15139-.55567c.7941 4.50356 3.93083 8.24147 8.22772 9.8056 4.29688 1.56413 9.10275.71673 12.60554-2.2227C28.34133 9.98771 30.01045 5.4024 29.21635.89884l3.15139-.55567z" fill="#FFD15C" fill-rule="evenodd"/></svg>
-
-			</div>
-		</div>
-		
-	</section>
-
-	<!-- section experience -->
-	<section id="experience">
-
-		<div class="container">
-			
-			<!-- section title -->
-			<h2 class="section-title wow fadeInUp">Experience</h2>
-
-			<div class="spacer" data-height="60"></div>
-			
-			<div class="row">
-
-				<div class="col-md-12 mt-2 mb-4 triangle-left-md triangle-top-sm">
-					<div class="rounded bg-dark shadow-light padding-30">
-						<div class="row">
-							<div class="col-md-12">
-								<p>Full-Stack Web Developer with many years of experience, having worked in many companies.</p>
-								<p>I consider myself an easygoing person and I really enjoy working in a team</p>
-								<p>Actually I'm working mainly with these technologies: </p>
-
-								<span style="color:#F1C40F;">Node</span> with <span style="color:#F1C40F;">NestJS</span>,
-								<span style="color:#F1C40F;">Docker</span> on back-end<br/>
-								<span style="color:#F1C40F;">React</span> on front-end<br/>
-								<span style="color:#F1C40F;">SQLServer</span> on database<br/><br/>
-								
-								<p>I also have worked with:</p>
-								
-								<span style="color:#F1C40F;">C#</span>,
-								<span style="color:#F1C40F;">Angular</span>,
-								<span style="color:#F1C40F;">PHP</span>,
-								<span style="color:#F1C40F;">MySQL</span>, 
-								<span style="color:#F1C40F;">MongoDB</span>, 
-								<span style="color:#F1C40F;">VB.Net</span>,  
-								<span style="color:#F1C40F;">Laravel</span><br/><br/>
-								
-								<p>In my free time I like to study <span style="color:#F1C40F;">Python</span> and <span style="color:#F1C40F;">Go</span>, playing <span style="color:#F1C40F;">bass</span>, practicing exercises, rock shows and pubs 🍺</p><br/>
-
-								<div class="mt-1">
-									<a href="philipeTavares.pdf" class="btn btn-default" target="_blank">
-										<i class="fa fa-download"></i>&nbsp;Resume
-									</a>
-								</div>
-								<div class="spacer d-md-none d-lg-none" data-height="30"></div>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-6">
-					
-					<!-- responsive spacer -->
-					<div class="spacer d-md-none d-lg-none" data-height="30"></div>
-
-					<!-- timeline wrapper -->
-					<div class="timeline exp bg-dark rounded shadow-light padding-30 overflow-hidden">
-
-						<div class="timeline-container wow fadeInUp">
-							<div class="content">
-								<span class="time">2021 - Present</span>
-								<h3 class="title">Full-Stack developer</h3>
-								<p>Skyone Solutions</p>
-							</div>
-						</div>
-						<!-- timeline item -->
-						<div class="timeline-container wow fadeInUp">
-							<div class="content">
-								<span class="time">2019 - 2021</span>
-								<h3 class="title">Full-Stack developer</h3>
-								<p>Instituto Estadual do Ambiente - INEA</p>
-							</div>
-						</div>
-
-						<!-- timeline item -->
-						<div class="timeline-container wow fadeInUp" data-wow-delay="0.2s">
-							<div class="content">
-								<span class="time">2017 - 2019</span>
-								<h3 class="title">Full-Stack developer</h3>
-								<p>Instituto Brasileiro de Geografia e Estatística - IBGE</p>
-							</div>
-						</div>
-
-						<!-- timeline item -->
-						<div class="timeline-container wow fadeInUp" data-wow-delay="0.2s">
-							<div class="content">
-								<span class="time">2016</span>
-								<h3 class="title">Full-Stack developer</h3>
-								<p>FIRJAN</p>
-							</div>
-						</div>
-
-						<!-- timeline item -->
-						<div class="timeline-container wow fadeInUp" data-wow-delay="0.4s">
-							<div class="content">
-								<span class="time">2011 - 2015</span>
-								<h3 class="title">Back-End Developer</h3>
-								<p>Piloti Mobile & Internet</p>
-							</div>
-						</div>
-						
-						<!-- timeline item -->
-						<div class="timeline-container wow fadeInUp" data-wow-delay="0.6s">
-							<div class="content">
-								<span class="time">2009 - 2011</span>
-								<h3 class="title">Back-End Developer</h3>
-								<p>ZONA Internet (360DBI)</p>
-							</div>
-						</div>
-
-						<!-- main line -->
-						<span class="line"></span>
-
-					</div>
-
-				</div>
-				
-				<div class="col-md-6">
-
-					<!-- timeline wrapper -->
-					<div class="timeline edu bg-dark rounded shadow-light padding-30 overflow-hidden">
-
-						<!-- timeline item -->
-						<div class="timeline-container wow fadeInUp">
-							<div class="content">
-								<span class="time">2009 - 2014</span>
-								<h3 class="title">Bachelor’s Degree</h3>
-								<p>Computer Science @ UVA - RJ</p>
-							</div>
-						</div>
-
-						<!-- timeline item -->
-						<div class="timeline-container wow fadeInUp" data-wow-delay="0.2s">
-							<div class="content">
-								<span class="time">2006 - 2008</span>
-								<h3 class="title">Bachelor’s Degree</h3>
-								<p>Information Systems @ PUC - RJ</p>
-							</div>
-						</div>
-
-						<span class="line"></span>
-
-					</div>
-
-				</div>
-
-			</div>
-
-		</div>
-		
-	</section>
-	
-	<!-- section works -->
-	<section id="works">
-
-		<div class="container">
-			
-			<!-- section title -->
-			<h2 class="section-title wow fadeInUp"> ̶R̶e̶c̶e̶n̶t̶&nbsp;&nbsp;&nbsp;Out of date works</h2>
-
-			<div class="spacer" data-height="60"></div>
-
-			<!-- portfolio filter (desktop) -->
-			<ul class="portfolio-filter list-inline wow fadeInUp">
-				<li class="current list-inline-item" data-filter="*">Everything</li>
-				<li class="list-inline-item" data-filter=".csharp">C#</li>
-				<li class="list-inline-item" data-filter=".angular">Angular</li>
-				<li class="list-inline-item" data-filter=".js">JS</li>
-				<!-- <li class="list-inline-item" data-filter=".node">NodeJS</li> -->
-				<li class="list-inline-item" data-filter=".php">PHP</li>
-				<li class="list-inline-item" data-filter=".python">Python</li>
-			</ul>
-			
-			<!-- portfolio filter (mobile) -->
-			<div class="pf-filter-wrapper">
-				<select class="portfolio-filter-mobile">
-					<option value="*">Everything</option>
-					<option value=".csharp">C#</option>
-					<option value=".angular">Angular</option>
-					<option value=".js">JS</option>
-					<!-- <option value=".node">NodeJS</option> -->
-					<option value=".php">PHP</option>
-					<option value=".python">Python</option>
-				</select>
-			</div>
-			
-			<!-- portolio wrapper -->
-			<div class="row portfolio-wrapper">
-				
-				<!-- portfolio item -->
-				<!--
-				<div class="col-md-4 col-sm-6 grid-item art">
-					<a href="https://via.placeholder.com/330x267" class="work-image">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">Art</span>
-								<h4 class="title">Project Managment Illustration</h4>
-								<span class="more-button"><i class="icon-magnifier-add"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="https://via.placeholder.com/330x267" alt="Portfolio-title" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-				</div>
-				-->
-
-				<!-- portfolio item -->
-				<!--
-				<div class="col-md-4 col-sm-6 grid-item creative design">
-					<a href="#small-dialog" class="work-content">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">Creative</span>
-								<h4 class="title">Guest App Walkthrough Screens</h4>
-								<span class="more-button"><i class="icon-options"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="https://via.placeholder.com/330x267" alt="Portfolio-title" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-					<div id="small-dialog" class="white-popup zoom-anim-dialog mfp-hide">
-						<img src="https://via.placeholder.com/590x280" alt="Title" />
-						<h2>Guest App Walkthrough Screens</h2>
-						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam hendrerit nibh in massa semper rutrum. In rhoncus eleifend mi id tempus.</p>
-						<p>Donec consectetur, libero at pretium euismod, nisl felis lobortis urna, id tristique nisl lectus eget ligula.</p>
-						<a href="#" class="btn btn-default">View on Dribbble</a>
-					</div>
-				</div>
-				-->
-
-				<!-- portfolio item -->
-				<!--
-				<div class="col-md-4 col-sm-6 grid-item branding">
-					<a href="https://www.youtube.com/watch?v=qf9z4ulfmYw" class="work-video">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">Branding</span>
-								<h4 class="title">Delivery App Wireframe</h4>
-								<span class="more-button"><i class="icon-camrecorder"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="https://via.placeholder.com/330x267" alt="Portfolio-title" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-				</div>
-				-->
-
-				<!-- portfolio item -->
-				<!--
-				<div class="col-md-4 col-sm-6 grid-item creative">
-					<a href="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/240233494&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true" class="work-video">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">Creative</span>
-								<h4 class="title">Onboarding Motivation</h4>
-								<span class="more-button"><i class="icon-music-tone-alt"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="https://via.placeholder.com/330x267" alt="Portfolio-title" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-				</div>
-				-->
-
-				<!-- portfolio item -->
-				<!--
-				<div class="col-md-4 col-sm-6 grid-item art branding">
-					<a href="#gallery-1" class="gallery-link">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">Art, Branding</span>
-								<h4 class="title">iMac Mockup Design</h4>
-								<span class="more-button"><i class="icon-picture"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="https://via.placeholder.com/330x267" alt="Portfolio-title" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-					<div id="gallery-1" class="gallery mfp-hide">
-						<a href="https://via.placeholder.com/330x267"></a>
-						<a href="https://via.placeholder.com/330x267"></a>
-					</div>
-				</div>
-				-->
-
-				<!-- portfolio item -->
-				<div class="col-md-4 col-sm-6 grid-item js">
-					<a href="https://selfbemestareventos.com/" target="_blank">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">JS</span>
-								<h4 class="title">Self Bem Estar e Eventos</h4>
-								<span class="more-button"><i class="icon-link"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="selfbemestar.png" alt="Site portfólio - Self Bem Estar e Eventos" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-				</div>
-				
-				<div class="col-md-4 col-sm-6 grid-item php js">
-					<a href="http://200.20.53.12:8080/atendimentoinea/index" target="_blank">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">PHP, JS</span>
-								<h4 class="title">Fila de atendimentos @ INEA</h4>
-								<span class="more-button"><i class="icon-link"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="fila_1.png" alt="Países IBGE" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-				</div>
-
-				<div class="col-md-4 col-sm-6 grid-item csharp">
-					<a href="https://paises.ibge.gov.br/" target="_blank">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">C#</span>
-								<h4 class="title">Países @ IBGE</h4>
-								<span class="more-button"><i class="icon-link"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="paises_ibge.png" alt="Países IBGE" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-				</div>
-				
-				<div class="col-md-4 col-sm-6 grid-item angular python">
-					<a href="#" target="_blank">
-						<div class="portfolio-item rounded shadow-dark">
-							<div class="details">
-								<span class="term">Angular, Python</span>
-								<h4 class="title">Lista Rock</h4>
-								<span class="more-button"><i class="icon-link"></i></span>
-							</div>
-							<div class="thumb">
-								<img src="listarock.png" alt="Lista Rock" />
-								<div class="mask"></div>
-							</div>
-						</div>
-					</a>
-				</div>
-
-			</div>
-
-		</div>
-
-	</section>
-
-	
-	<!-- section blog -->
-	<!--
-	<section id="blog">
-	
-		<div class="spacer" data-height="60"></div>
-		
-		<div class="container">
-			
-			<h2 class="section-title wow fadeInUp">Latest Posts</h2>
-
-			<div class="spacer" data-height="60"></div>
-			
-			<div class="row blog-wrapper">
-				
-				<div class="col-md-4">
-					
-					<div class="blog-item rounded bg-dark shadow-light wow fadeIn">
-						<div class="thumb">
-							<a href="#">
-								<span class="category">Reviews</span>
-							</a>
-							<a href="#">
-								<img src="https://via.placeholder.com/330x215" alt="blog-title" />
-							</a>
-						</div>
-						<div class="details">
-							<h4 class="my-0 title"><a href="#">5 Best App Development Tool for Your Project</a></h4>
-							<ul class="list-inline meta mb-0 mt-2">
-								<li class="list-inline-item">09 February, 2020</li>
-								<li class="list-inline-item">Bolby</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4">
-					
-					<div class="blog-item rounded bg-dark shadow-light wow fadeIn">
-						<div class="thumb">
-							<a href="#">
-								<span class="category">Tutorial</span>
-							</a>
-							<a href="#">
-								<img src="https://via.placeholder.com/330x215" alt="blog-title" />
-							</a>
-						</div>
-						<div class="details">
-							<h4 class="my-0 title"><a href="#">Common Misconceptions About Payment</a></h4>
-							<ul class="list-inline meta mb-0 mt-2">
-								<li class="list-inline-item">07 February, 2020</li>
-								<li class="list-inline-item">Bolby</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4">
-					
-					<div class="blog-item rounded bg-dark shadow-light wow fadeIn">
-						<div class="thumb">
-							<a href="#">
-								<span class="category">Business</span>
-							</a>
-							<a href="#">
-								<img src="https://via.placeholder.com/330x215" alt="blog-title" />
-							</a>
-						</div>
-						<div class="details">
-							<h4 class="my-0 title"><a href="#">3 Things To Know About Startup Business</a></h4>
-							<ul class="list-inline meta mb-0 mt-2">
-								<li class="list-inline-item">06 February, 2020</li>
-								<li class="list-inline-item">Bolby</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-
-			</div>
-
-		</div>
-
-		<div class="spacer" data-height="60"></div>
-		
-	</section>
-	-->
-	
-	<div class="spacer" data-height="96"></div>
-	
-</main>
-
-<!-- Go to top button -->
-<a href="javascript:" id="return-to-top"><i class="fas fa-arrow-up"></i></a>
-
-<!-- SCRIPTS -->
-<script src="js/jquery-1.12.3.min.js"></script>
-<script src="js/jquery.easing.min.js"></script>
-<script src="js/jquery.waypoints.min.js"></script>
-<script src="js/jquery.counterup.min.js"></script>
-<script src="js/popper.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/isotope.pkgd.min.js"></script>
-<script src="js/infinite-scroll.min.js"></script>
-<script src="js/imagesloaded.pkgd.min.js"></script>
-<script src="js/slick.min.js"></script>
-<script src="js/contact.js"></script>
-<script src="js/validator.js"></script>
-<script src="js/wow.min.js"></script>
-<script src="js/morphext.min.js"></script>
-<script src="js/parallax.min.js"></script>
-<script src="js/jquery.magnific-popup.min.js"></script>
-<script src="js/custom.js"></script>
+<script src="scripts/main.js"></script>
 
 </body>
 </html>
