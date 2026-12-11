@@ -349,6 +349,8 @@
   .job .role { color: #cc3300; font-weight: bold; font-size: 17px; margin: 0 0 2px; }
   .job .company { color: #1400c8; font-weight: bold; margin: 0 0 6px; }
   .job .desc { margin: 0; line-height: 1.5; }
+  .job ul.desc { padding-left: 20px; }
+  .job ul.desc li { margin-bottom: 4px; }
 
   .countdown {
     border: 3px solid #00ffff;
